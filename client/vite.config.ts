@@ -4,6 +4,8 @@ import babel from '@rolldown/plugin-babel'
 import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
+// Note: 'darkMode' is a Tailwind CSS option, not a Vite config option.
+// Configure dark mode in tailwind.config.js (e.g. module.exports = { darkMode: 'class', ... })
 export default defineConfig({
   plugins: [
     react(),
